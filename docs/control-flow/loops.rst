@@ -209,20 +209,20 @@ a copy of the ``collection`` is often modified instead:
 
 .. code-block:: pycon
 
-   >>> for key, title in data_types.items():
+   >>> for key, title in toc.items():
    ...     if key == 0:
-   ...         del data_types[key]
+   ...         del toc[key]
    ...
    Traceback (most recent call last):
      File "<python-input-2>", line 1, in <module>
-       for key, title in data_types.items():
+       for key, title in toc.items():
                            ~~~~~~~~~~~~~~~~^^
    RuntimeError: dictionary changed size during iteration
-   >>> for key, title in data_types.copy().items():
+   >>> for key, title in toc.copy().items():
    ...     if key == 0:
-   ...         del data_types[key]
+   ...         del toc[key]
    ...
-   >>> data_types
+   >>> toc
    {1: 'Numbers', 2: 'Lists'}
 
 Checks

@@ -5,9 +5,9 @@ A list in Python is similar to an array in Java or C: an ordered collection of
 objects. However, unlike lists in many other languages, Python lists can contain
 different types of elements; a list element can be any Python object, including
 :doc:`../strings/index`, :doc:`tuples`, :doc:`lists`, :doc:`../dicts`,
-:doc:`../../functions/index`, :doc:`../../save-data/files` and any kind of
-:doc:`../numbers/index`. You create a list by enclosing no elements or elements
-separated by commas in square brackets, like this:
+:doc:`../../functions/index`, :doc:`../../save-data/files-directories` and any
+kind of :doc:`../numbers/index`. You create a list by enclosing no elements or
+elements separated by commas in square brackets, like this:
 
 .. code-block:: python
    :linenos:
@@ -279,6 +279,28 @@ numbers and strings, an :term:`Exception` is therefore thrown:
      File "<stdin>", line 1, in <module>
    TypeError: '<' not supported between instances of 'str' and 'int'
 
+Even an empty list causes a traceback:
+
+.. code-block:: pycon
+   :class: bad
+
+   >>> empty_list = []
+   >>> min(empty_list)
+   Traceback (most recent call last):
+     File "<python-input-12>", line 1, in <module>
+       min(empty_list)
+       ~~~^^^^^^^^^^^^
+   ValueError: min() iterable argument is empty
+
+You can prevent this by throwing an :doc:`exception
+<../../control-flow/exceptions>`, but it is easier to specify a default value:
+
+.. code-block:: pycon
+   :class: good
+
+   >>> min(empty_list, default="")
+   ''
+
 User-defined sorting
 ::::::::::::::::::::
 
@@ -404,7 +426,7 @@ the first element and then according to the second element (and so on).
 .. code-block:: pycon
 
    >>> ll = [[1.0, 1.1], [1.0, 1.1, 1.2], [0.9, 1.3]]
-   >>> max(ll)
+   >>> max(ll, default=[])
    [1.0, 1.1, 1.2]
 
 Search in a list
