@@ -19,6 +19,7 @@ emergencies when we need to start branches for older versions.
 Added
 ~~~~~
 
+* 📝 Add enum namespace constants
 * 📝 Add recommendations on programming style
 
   * Add CSS classes 'good' and 'bad'

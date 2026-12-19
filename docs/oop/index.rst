@@ -53,4 +53,5 @@ be the beginning of a simple shapes module for a drawing program.
    property
    types
    namespaces
+   enum
    dataclasses
