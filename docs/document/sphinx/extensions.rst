@@ -324,6 +324,24 @@ Third-party extensions
     .. image:: https://raster.shields.io/github/license/sloria/sphinx-issues
        :alt: Lizenz
 
+`sphinx-llm <https://github.com/NVIDIA/sphinx-llm>`_
+    LLM extensions for the Sphinx documentation
+
+    .. image:: https://raster.shields.io/github/stars/NVIDIA/sphinx-llm
+       :alt: Stars
+       :target: https://github.com/NVIDIA/sphinx-llm
+
+    .. image:: https://raster.shields.io/github/contributors/NVIDIA/sphinx-llm
+       :alt: Contributors
+       :target: https://github.com/NVIDIA/sphinx-llm/graphs/contributors
+
+    .. image:: https://raster.shields.io/github/commit-activity/y/NVIDIA/sphinx-llm
+       :alt: Commit activity
+       :target: https://github.com/NVIDIA/sphinx-llm/graphs/commit-activity
+
+    .. image:: https://raster.shields.io/github/license/NVIDIA/sphinx-llm
+       :alt: Lizenz
+
 `Sphinx-pyreverse <https://github.com/sphinx-pyreverse/sphinx-pyreverse>`_
     creates a UML diagram of Python modules.
 
